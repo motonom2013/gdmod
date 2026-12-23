@@ -1,0 +1,13 @@
+{
+  "geode": "5.10.1",
+  "gd": { "win": "2.2081", "android": "2.2081" },
+  "id": "motonom.framewindow",
+  "name": "Frame Window Counter",
+  "version": "v0.1.0",
+  "developer": "Motonom",
+  "description": "Records a macro, finds frame windows, shows a counter.",
+  "settings": {
+    "mode": { "type": "string", "name": "Mode", "default": "off", "one-of": ["off", "record", "analyze", "showcase"] },
+    "speed": { "type": "int", "name": "Analyze speed", "default": 6, "min": 1, "max": 20 }
+  }
+}
